@@ -1,0 +1,92 @@
+<p align="center">
+  <img src="images/NEXUSWAVE_BANNER.svg" alt="NEXUSWAVE-UPDATER banner" width="100%">
+</p>
+
+# NEXUSWAVE-UPDATER
+
+<p align="center">
+  <a href="README.md">English</a> |
+  <a href="README_spa.md">Español</a> |
+  <b>Deutsch</b> |
+  <a href="README_fra.md">Français</a> |
+  <a href="README_ita.md">Italiano</a> |
+  <a href="README_jpn.md">日本語</a> |
+  <a href="README_zho.md">简体中文</a> |
+  <a href="README_por.md">Português</a>
+</p>
+
+### Installiert und aktualisiert NEXUSWAVE auf einem Rechner
+
+<p align="center">
+  <img src="https://img.shields.io/badge/License-GPL--3.0--or--later-0284c7.svg" alt="License">
+  <img src="https://img.shields.io/badge/Version-0.0.1-1d4ed8.svg" alt="Version">
+  <img src="https://img.shields.io/badge/Maturity-scaffolding-94a3b8.svg" alt="Maturity">
+</p>
+
+---
+
+**Stand:** Version 0.0.1. Update-Engine, Kommandozeile und Fenster sind nur mit automatischen Tests erprobt. Kein Repository der Familie hat ein Release und es ist kein Release-Schlüssel eingerichtet. Nichts wurde auf echter Hardware erprobt.
+
+## Überblick
+
+NEXUSWAVE ist eine modulare Plattform aus Knoten, Teilsystemen und Werkzeugen, um analogen UKW-Rundfunk zu erzeugen, zu verarbeiten, zu verteilen, zu überwachen und zu steuern. Sie arbeitet mit MPX im Basisband; sie erzeugt und verstärkt kein HF-Signal.
+
+Findet, installiert und aktualisiert die NEXUSWAVE-Repositorys Projekt für Projekt, per Kommandozeile oder Fenster in acht Sprachen. Jeder Kandidat wird in einem separaten Ordner gebaut, bevor er eingesetzt wird. Noch hat kein Repository ein Release und es ist kein Release-Schlüssel eingerichtet, daher installiert der voreingestellte Kanal nichts.
+
+## Projektstatus
+
+🟢 Fertig und geprüft · 🟡 Funktioniert mit bekannten Grenzen · 🟠 Teilweise oder ungeprüft · 🔴 Nicht vorhanden
+
+| Bereich | Stand | Bedeutung |
+|---|---|---|
+| Software | 🟠 | Geschrieben; nur mit automatischen Tests erprobt. |
+| Tests | 🟠 | Temporäre Repositorys und simulierte Antworten; kein Release der Familie wurde installiert. |
+| Hardware | 🔴 | Nichts lief auf echter Hardware. |
+| Dokumentation | 🟠 | Acht README und erste Notizen; wächst mit dem Code. |
+
+## Was es tut
+
+- Erkennung über das Manifest jedes Repositorys und Versionsvergleich
+- Signatur- und SHA-256-Prüfung, gestufte Installation, Sicherungen und Rückweg
+- Releases der Familie, sobald es einen Release-Schlüssel gibt
+
+## Architektur
+
+<p align="center">
+  <img src="images/architecture.svg" alt="NEXUSWAVE-UPDATER - Architektur" width="100%">
+</p>
+
+Hauptbestandteile: Discovery, Verification, Staged install, Command line and window.
+
+## Aufbau des Repositorys
+
+<p align="center">
+  <img src="images/repository-structure.svg" alt="NEXUSWAVE-UPDATER - Aufbau des Repositorys" width="100%">
+</p>
+
+## Erste Schritte
+
+Repository klonen, dann Prüfung und Tests ausführen (Python 3.11 oder neuer; die übrigen Werkzeuge hängen von der Sprache des Repositorys ab):
+
+```bash
+git clone https://github.com/JuanenRac/NEXUSWAVE-UPDATER.git
+cd NEXUSWAVE-UPDATER
+python tools/nexuswave_ci_validate.py
+python -m pip install -e ".[dev]"
+python -m pytest tests -q
+python -m nexuswave_updater --cli status
+```
+
+## Grundregeln
+
+- Nichts hier ist auf echter Hardware validiert; Ergebnisse stammen aus Dokumenten, Tests oder Simulatoren.
+- Kritische Schutzfunktionen sind physisch oder in einer unabhängigen Steuerung; keine Rolle und kein Befehl setzt sie außer Kraft, und jeder Knoten bleibt eigenständig.
+- Am Prüfstand mit Kunstlast oder ohne HF-Stufe arbeiten und die Gesetze des Landes einhalten.
+
+## Verwandte Repositorys
+
+[NEXUSWAVE-TOOLS](https://github.com/JuanenRac/NEXUSWAVE-TOOLS) · [NEXUSWAVE-DOCS](https://github.com/JuanenRac/NEXUSWAVE-DOCS) · [NEXUSWAVE-CORE](https://github.com/JuanenRac/NEXUSWAVE-CORE) · [NEXUSWAVE-API](https://github.com/JuanenRac/NEXUSWAVE-API)
+
+## Lizenz
+
+GPL-3.0-or-later. Siehe [LICENSE](LICENSE). Lizenzen von Drittcode vor der Wiederverwendung prüfen.

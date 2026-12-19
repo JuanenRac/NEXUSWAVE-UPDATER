@@ -1,0 +1,16 @@
+{
+  "inputs": [
+    "Repository manifests",
+    "Signed release tags"
+  ],
+  "repository": "NEXUSWAVE-UPDATER",
+  "modules": [
+    "Discovery",
+    "Verification",
+    "Staged install",
+    "Command line and window"
+  ],
+  "outputs": [
+    "Checkouts in the workspace"
+  ]
+}

@@ -1,0 +1,92 @@
+<p align="center">
+  <img src="images/NEXUSWAVE_BANNER.svg" alt="NEXUSWAVE-UPDATER banner" width="100%">
+</p>
+
+# NEXUSWAVE-UPDATER
+
+<p align="center">
+  <b>English</b> |
+  <a href="README_spa.md">Español</a> |
+  <a href="README_deu.md">Deutsch</a> |
+  <a href="README_fra.md">Français</a> |
+  <a href="README_ita.md">Italiano</a> |
+  <a href="README_jpn.md">日本語</a> |
+  <a href="README_zho.md">简体中文</a> |
+  <a href="README_por.md">Português</a>
+</p>
+
+### Installs and updates NEXUSWAVE on a computer
+
+<p align="center">
+  <img src="https://img.shields.io/badge/License-GPL--3.0--or--later-0284c7.svg" alt="License">
+  <img src="https://img.shields.io/badge/Version-0.0.1-1d4ed8.svg" alt="Version">
+  <img src="https://img.shields.io/badge/Maturity-scaffolding-94a3b8.svg" alt="Maturity">
+</p>
+
+---
+
+**Where it stands:** version 0.0.1. The update engine, the command line and the windows are tried only with automated tests. No repository of the family has a release and no release key is configured. Nothing has been tried on real hardware.
+
+## Overview
+
+NEXUSWAVE is a modular platform of nodes, subsystems and tools to generate, process, distribute, monitor and control analog FM broadcast. It works with MPX baseband; it does not generate or amplify RF.
+
+Finds, installs and updates the NEXUSWAVE repositories one project at a time, from the command line or a window in eight languages. It builds each candidate in a staging folder before putting it in place. No repository has a release yet and no release key is configured, so the default release channel installs nothing.
+
+## Project status
+
+🟢 Done and verified · 🟡 Works, with known limits · 🟠 Partly done or not verified yet · 🔴 Not done
+
+| Area | State | What it means here |
+|---|---|---|
+| Software | 🟠 | Written; tried only with automated tests. |
+| Tests | 🟠 | Temporary repositories and fake answers; no release of the family has been installed. |
+| Hardware | 🔴 | Nothing has run on real hardware. |
+| Documentation | 🟠 | Eight READMEs and first notes; it will grow with the code. |
+
+## What it does
+
+- Discovery by the manifest of each repository and version comparison
+- Signature and SHA-256 checks, staged install, backups and rollback
+- Releases of the family, once there is a release key
+
+## Architecture
+
+<p align="center">
+  <img src="images/architecture.svg" alt="NEXUSWAVE-UPDATER - Architecture" width="100%">
+</p>
+
+Main parts: Discovery, Verification, Staged install, Command line and window.
+
+## Repository structure
+
+<p align="center">
+  <img src="images/repository-structure.svg" alt="NEXUSWAVE-UPDATER - Repository structure" width="100%">
+</p>
+
+## Getting started
+
+Clone the repository and run the check and the tests (Python 3.11 or newer; the other tools depend on the language of the repository):
+
+```bash
+git clone https://github.com/JuanenRac/NEXUSWAVE-UPDATER.git
+cd NEXUSWAVE-UPDATER
+python tools/nexuswave_ci_validate.py
+python -m pip install -e ".[dev]"
+python -m pytest tests -q
+python -m nexuswave_updater --cli status
+```
+
+## Ground rules
+
+- Nothing here is validated on real hardware; results come from documents, tests or simulators.
+- Critical protections are physical or in an independent controller; no role or command overrides them, and every node keeps local autonomy.
+- Use a dummy load or no RF stage on the bench and follow the law of your country.
+
+## Related repositories
+
+[NEXUSWAVE-TOOLS](https://github.com/JuanenRac/NEXUSWAVE-TOOLS) · [NEXUSWAVE-DOCS](https://github.com/JuanenRac/NEXUSWAVE-DOCS) · [NEXUSWAVE-CORE](https://github.com/JuanenRac/NEXUSWAVE-CORE) · [NEXUSWAVE-API](https://github.com/JuanenRac/NEXUSWAVE-API)
+
+## License
+
+GPL-3.0-or-later. See [LICENSE](LICENSE). Check the licences of third-party code before reusing it.
