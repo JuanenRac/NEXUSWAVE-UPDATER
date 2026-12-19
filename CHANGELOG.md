@@ -2,6 +2,14 @@
 
 ## [Unreleased]
 
+### Changed
+
+- The manifest of this repository states `evidence` and `hardware_bound`.
+- The shared validator requires `evidence` and `hardware_bound` in the project manifest.
+- The workflows use the newer pinned versions of the actions they call.
+- Development tools: ruff 0.17.7 and mypy 2.4.1.
+- The test of a hanging step no longer fails when the ended process disappears while it is being read.
+
 ## [0.0.1]
 
 ### Added
