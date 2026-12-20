@@ -1,5 +1,5 @@
 @echo off
-REM NEXUSWAVE-UPDATER. Copyright (C) 2026 JuanenRac (Electro Hobby 3D). GPL-3.0-or-later.
+REM NEXUSWAVE-UPDATER. Copyright (C) 2026 JuanenRac (Electro Hobby 3D) <electrohobby3d@gmail.com>. GPL-3.0-or-later.
 cd /d "%~dp0"
 if "%~1"=="" (
   wscript.exe //B "%~dp0run-gui.vbs"
