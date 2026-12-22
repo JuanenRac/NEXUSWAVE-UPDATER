@@ -10,6 +10,8 @@
 
 - The signed release registry no longer accepts `schema_version: true` as version 1: the schema version must be the integer 1. More limit tests of the registry: non-integer schema versions, numbers that are not finite, versions that must match as a whole and in ASCII digits only and one bad release refusing the whole file.
 
+- A step time limit of `NaN` or `Infinity` in a hand-edited settings file (`git_timeout_s`, `build_timeout_s`) no longer reaches the wait of the child process: a number that is not finite leaves the default, like any other value that is not a time. Tests of the limits at their edges (fractions, zero, an empty command).
+
 ### Security
 
 - **The phone app is installed only when its signer is trusted:** `android --apply` now needs the certificate of the project (the file of trusted signers, or `--cert-sha256`); no certificate is included yet, so it has to be given, and `--allow-unpinned` is the explicit way to install without that check.

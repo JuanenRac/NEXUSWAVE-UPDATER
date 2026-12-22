@@ -59,6 +59,29 @@ class TestTimeLimits:
         _settings(monkeypatch, {"build_timeout_s": value})
         assert git_ops.step_timeout(["cmd"]) == 3600
 
+    @pytest.mark.parametrize("value", [float("nan"), float("inf"), float("-inf")])
+    def test_a_number_that_is_not_finite_leaves_the_default(self, monkeypatch, value):
+        _settings(monkeypatch, {"git_timeout_s": value, "build_timeout_s": value})
+        assert git_ops.step_timeout(["git", "fetch"]) == 600
+        assert git_ops.step_timeout(["cmd"]) == 3600
+
+    def test_a_json_file_with_nan_or_infinity_leaves_the_default(self, monkeypatch):
+        import json
+
+        parsed = json.loads('{"git_timeout_s": NaN, "build_timeout_s": Infinity}')
+        _settings(monkeypatch, parsed)
+        assert git_ops.step_timeout(["git", "fetch"]) == 600
+        assert git_ops.step_timeout(["cmd"]) == 3600
+
+    def test_an_empty_command_uses_the_build_limit(self, monkeypatch):
+        _settings(monkeypatch, {})
+        assert git_ops.step_timeout([]) == 3600
+
+    def test_zero_and_a_fraction_are_numbers_of_seconds(self, monkeypatch):
+        _settings(monkeypatch, {"git_timeout_s": 0.5, "build_timeout_s": 0.0})
+        assert git_ops.step_timeout(["git"]) == 0.5
+        assert git_ops.step_timeout(["x"]) is None
+
     @pytest.mark.parametrize("capture", [True, False])
     def test_a_step_that_hangs_is_ended_with_what_it_started(self, monkeypatch, tmp_path: Path, capture):
         _settings(monkeypatch, {"build_timeout_s": 20})   # long enough for two interpreters to start on a busy machine
