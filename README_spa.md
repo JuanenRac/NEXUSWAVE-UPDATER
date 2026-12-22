@@ -31,13 +31,13 @@ GPL-3.0-or-later - see LICENSE
 
 ---
 
-**Dónde está:** versión 0.0.1. El motor de actualización, la línea de comandos y las ventanas solo se han probado con pruebas automáticas. La clave pública de releases está fijada; ningún repositorio de la familia tiene todavía releases. Nada se ha probado en hardware real.
+**Dónde está:** versión 0.0.1. El motor de actualización, la línea de comandos y las ventanas solo se han probado con pruebas automáticas. La clave pública de releases está fijada: el canal de releases solo instala las firmadas con ella, y no se ha probado a instalar ninguna. Nada se ha probado en hardware real.
 
 ## Resumen
 
 NEXUSWAVE es una plataforma modular de nodos, subsistemas y herramientas para generar, procesar, distribuir, supervisar y controlar radiodifusión FM analógica. Trabaja con MPX en banda base; no genera ni amplifica RF.
 
-Busca, instala y actualiza los repositorios de NEXUSWAVE un proyecto cada vez, desde la línea de comandos o una ventana en ocho idiomas. Compila cada versión candidata en una carpeta aparte antes de ponerla en su sitio. La clave pública de releases está fijada, pero ningún repositorio tiene todavía releases, así que el canal por defecto no instala nada. Tiene además un modelo de la comprobación de un paquete de actualización firmado para un nodo y de la vuelta atrás de uno defectuoso; todavía nada lo usa y no lee ningún dispositivo ni red.
+Busca, instala y actualiza los repositorios de NEXUSWAVE un proyecto cada vez, desde la línea de comandos o una ventana en ocho idiomas. Compila cada versión candidata en una carpeta aparte antes de ponerla en su sitio. La clave pública de releases está fijada y el canal por defecto solo instala releases firmadas con ella. Tiene además un modelo de la comprobación de un paquete de actualización firmado para un nodo y de la vuelta atrás de uno defectuoso; todavía nada lo usa y no lee ningún dispositivo ni red.
 
 ## Estado del proyecto
 

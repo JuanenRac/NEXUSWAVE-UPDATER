@@ -1,6 +1,6 @@
 # NEXUSWAVE-UPDATER: CLI Reference
 
-> **No release yet.** The updater ships the public release key of the ecosystem and pins its fingerprint, but no repository of the family has a release, so nothing is installed from the release channel. What follows describes how the mechanism works.
+> The updater ships the public release key of the ecosystem and pins its fingerprint: the release channel installs only what is signed with it. No installation from a published release has been tried. What follows describes how the mechanism works.
 
 `nexuswave-updater` with no arguments opens a windowed Qt Quick GUI. Passing `--cli` switches
 to the headless argparse CLI documented here, before the optional desktop
@@ -211,10 +211,10 @@ an update is checked before anything is built, and a refused candidate leaves th
 
 ### The signers of the ecosystem
 
-`src/nexuswave_updater/data/allowed_signers` is where the public key(s) of the ecosystem will be shipped, with their SHA256 fingerprints pinned in `signature.py`. **Today it holds none.** When no
+`src/nexuswave_updater/data/allowed_signers` holds the public release key of the ecosystem, and its SHA256 fingerprint is pinned in `signature.py`. When no
 `allowed_signers_file` is chosen, a signature is checked against that file, and only while the keys in it are exactly the pinned ones: a changed, added or missing key makes the check
 fail (it never falls back to "trust anything"). A file chosen with `allowed_signers_file` replaces it on purpose. A test fails when the shipped file and the pin drift apart. The
-default channel (release) installs nothing while there is no key. On the development channel the default policy is `warn`, so an unsigned commit is installed with a warning.
+default channel (release) installs nothing while no repository has a signed release tag. On the development channel the default policy is `warn`, so an unsigned commit is installed with a warning.
 
 ### Only SSH signatures on commits (off by default)
 

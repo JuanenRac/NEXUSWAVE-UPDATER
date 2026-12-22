@@ -1,6 +1,6 @@
 # Only signed tags
 
-> **No release yet.** The updater ships the public release key of the ecosystem and pins its fingerprint, but no repository of the family has a release, so nothing is installed from the release channel. What follows describes how the mechanism works.
+> The updater ships the public release key of the ecosystem and pins its fingerprint: the release channel installs only what is signed with it. No installation from a published release has been tried. What follows describes how the mechanism works.
 
 By default the updater installs what the GitHub remote serves and warns about an unsigned revision (see the signature policy in the settings). The **only signed tags** mode is stricter and is **off by default**: with it on, a project is installed or updated only when its candidate revision is pointed at by an **annotated git tag** whose signature `git verify-tag` accepts against an **allowed-signers file pinned by its SHA-256**.
 
