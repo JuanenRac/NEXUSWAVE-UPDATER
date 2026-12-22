@@ -53,9 +53,9 @@ from .updater_core import PROFILE as _PROFILE
 #: The allowed-signers file of the ecosystem, shipped inside the package, and the fingerprints of the keys it may hold. The file is only trusted while the keys in it are exactly
 #: these: a changed or added key makes every check against it fail closed until the pin below is changed on purpose (and the change reviewed).
 ECOSYSTEM_SIGNERS_FILE = Path(__file__).with_name("data") / "allowed_signers"
-#: Empty on purpose: the family has no release key yet, so nothing is trusted and the release channel installs nothing.
-PINNED_SIGNER_FINGERPRINTS: frozenset[str] = frozenset()
-NO_RELEASE_KEY = "no release signing key is configured for NEXUSWAVE yet: nothing can be installed from the release channel"
+#: The release key of the ecosystem. With an empty set nothing is trusted and the release channel installs nothing.
+PINNED_SIGNER_FINGERPRINTS: frozenset[str] = frozenset({"SHA256:P5epwmCUEbsXNwKdzrSdvcs/ByYb8WxnIoQzEErEi2Y"})
+NO_RELEASE_KEY = "no release signing key is pinned for NEXUSWAVE: nothing can be installed from the release channel"
 _KEY_TYPES = ("ssh-", "ecdsa-", "sk-")
 CHANNEL_RELEASE = "release"
 CHANNEL_DEVELOPMENT = "development"

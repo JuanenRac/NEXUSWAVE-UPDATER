@@ -27,13 +27,15 @@ from test_install import git, write_build_script, write_manifest
 needs_ssh_keygen = pytest.mark.skipif(shutil.which("ssh-keygen") is None, reason="ssh-keygen not available")
 
 
-def test_no_release_key_is_configured_yet_and_nothing_is_trusted():
-    """The family has no release key: the shipped file holds none, nothing is pinned and every check against it fails closed."""
-    assert ECOSYSTEM_SIGNERS_FILE.is_file()
-    assert signer_fingerprints(ECOSYSTEM_SIGNERS_FILE) == set() == set(PINNED_SIGNER_FINGERPRINTS)
-    assert ecosystem_signers_problem() == signature.NO_RELEASE_KEY
-    path, problem = signature.signers_file_for_tags(SignaturePolicy())
-    assert path is None and problem == signature.NO_RELEASE_KEY
+def test_the_shipped_file_holds_exactly_the_pinned_release_key():
+    """One key is pinned and the shipped file holds it and nothing else."""
+    assert set(PINNED_SIGNER_FINGERPRINTS) == {"SHA256:P5epwmCUEbsXNwKdzrSdvcs/ByYb8WxnIoQzEErEi2Y"} == signer_fingerprints(ECOSYSTEM_SIGNERS_FILE)
+    assert ecosystem_signers_problem() is None
+    assert signature.signers_file_for_tags(SignaturePolicy()) == (str(ECOSYSTEM_SIGNERS_FILE), None)
+
+
+def test_with_nothing_pinned_nothing_is_trusted():
+    assert ecosystem_signers_problem(pinned=frozenset()) == signature.NO_RELEASE_KEY
 
 
 @needs_ssh_keygen

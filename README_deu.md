@@ -31,13 +31,13 @@ GPL-3.0-or-later - see LICENSE
 
 ---
 
-**Stand:** Version 0.0.1. Update-Engine, Kommandozeile und Fenster sind nur mit automatischen Tests erprobt. Kein Repository der Familie hat ein Release und es ist kein Release-Schlüssel eingerichtet. Nichts wurde auf echter Hardware erprobt.
+**Stand:** Version 0.0.1. Update-Engine, Kommandozeile und Fenster sind nur mit automatischen Tests erprobt. Der öffentliche Release-Schlüssel ist festgelegt; noch hat kein Repository der Familie ein Release. Nichts wurde auf echter Hardware erprobt.
 
 ## Überblick
 
 NEXUSWAVE ist eine modulare Plattform aus Knoten, Teilsystemen und Werkzeugen, um analogen UKW-Rundfunk zu erzeugen, zu verarbeiten, zu verteilen, zu überwachen und zu steuern. Sie arbeitet mit MPX im Basisband; sie erzeugt und verstärkt kein HF-Signal.
 
-Findet, installiert und aktualisiert die NEXUSWAVE-Repositorys Projekt für Projekt, per Kommandozeile oder Fenster in acht Sprachen. Jeder Kandidat wird in einem separaten Ordner gebaut, bevor er eingesetzt wird. Noch hat kein Repository ein Release und es ist kein Release-Schlüssel eingerichtet, daher installiert der voreingestellte Kanal nichts. Außerdem enthält er ein Modell der Prüfung eines signierten Aktualisierungspakets für einen Knoten und des Zurücksetzens eines fehlerhaften; noch nutzt es nichts, und es liest weder Gerät noch Netz.
+Findet, installiert und aktualisiert die NEXUSWAVE-Repositorys Projekt für Projekt, per Kommandozeile oder Fenster in acht Sprachen. Jeder Kandidat wird in einem separaten Ordner gebaut, bevor er eingesetzt wird. Der öffentliche Release-Schlüssel ist festgelegt, aber noch hat kein Repository ein Release, daher installiert der voreingestellte Kanal nichts. Außerdem enthält er ein Modell der Prüfung eines signierten Aktualisierungspakets für einen Knoten und des Zurücksetzens eines fehlerhaften; noch nutzt es nichts, und es liest weder Gerät noch Netz.
 
 ## Projektstatus
 
@@ -54,7 +54,7 @@ Findet, installiert und aktualisiert die NEXUSWAVE-Repositorys Projekt für Proj
 
 - Erkennung über das Manifest jedes Repositorys und Versionsvergleich
 - Signatur- und SHA-256-Prüfung, gestufte Installation, Sicherungen und Rückweg
-- Releases der Familie, sobald es einen Release-Schlüssel gibt
+- Releases der Familie, geprüft mit dem festgelegten Schlüssel
 
 ## Architektur
 

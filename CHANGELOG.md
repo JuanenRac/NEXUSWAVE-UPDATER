@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- The public release key of the ecosystem is shipped in `data/allowed_signers` and its fingerprint is pinned in `signature.py`, so the release channel can verify signed tags and the signed release registry. No release exists yet.
+
+- Manual build workflow (`.github/workflows/package-build.yml`): the Python wheel, with `SHA256SUMS`, a build manifest and a build-provenance attestation. It signs and publishes nothing.
+
 - README (eight languages) and `docs/`: state the model of signed node packages, document the `android` command and list every command in the usage text, and say where the update profiles come from. The repository structure figure lists the folders the repository has now.
 ### Fixed
 
