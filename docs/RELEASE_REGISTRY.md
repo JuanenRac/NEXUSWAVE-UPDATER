@@ -1,6 +1,6 @@
 # The signed registry of releases
 
-> **No release yet.** The updater ships the public release key of the ecosystem and pins its fingerprint, but no repository of the family has a release, so nothing is installed from the release channel. What follows describes how the mechanism works.
+> The updater ships the public release key of the ecosystem and pins its fingerprint: the release channel installs only what is signed with it. No installation from a published release has been tried. What follows describes how the mechanism works.
 
 A tag in a repository says "this commit is version X" only as far as the repository can be trusted. The registry is a second statement, made by the maintainer's key and kept **outside** the repositories it describes, so a release cannot list itself.
 

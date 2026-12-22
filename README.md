@@ -31,13 +31,13 @@ GPL-3.0-or-later - see LICENSE
 
 ---
 
-**Where it stands:** version 0.0.1. The update engine, the command line and the windows are tried only with automated tests. The public release key is pinned; no repository of the family has a release yet. Nothing has been tried on real hardware.
+**Where it stands:** version 0.0.1. The update engine, the command line and the windows are tried only with automated tests. The public release key is pinned: the release channel installs only releases signed with it, and no installation from one has been tried. Nothing has been tried on real hardware.
 
 ## Overview
 
 NEXUSWAVE is a modular platform of nodes, subsystems and tools to generate, process, distribute, monitor and control analog FM broadcast. It works with MPX baseband; it does not generate or amplify RF.
 
-Finds, installs and updates the NEXUSWAVE repositories one project at a time, from the command line or a window in eight languages. It builds each candidate in a staging folder before putting it in place. The public release key is pinned, but no repository has a release yet, so the default release channel installs nothing. It also holds a model of the check of a signed update package for a node and of the rollback of a bad one; nothing uses it yet and it reads no device or network.
+Finds, installs and updates the NEXUSWAVE repositories one project at a time, from the command line or a window in eight languages. It builds each candidate in a staging folder before putting it in place. The public release key is pinned, and the default release channel installs only releases signed with it. It also holds a model of the check of a signed update package for a node and of the rollback of a bad one; nothing uses it yet and it reads no device or network.
 
 ## Project status
 

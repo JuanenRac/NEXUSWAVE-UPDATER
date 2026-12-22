@@ -31,13 +31,13 @@ GPL-3.0-or-later - see LICENSE
 
 ---
 
-**Où en est le projet :** version 0.0.1. Le moteur de mise à jour, la ligne de commande et les fenêtres n'ont été essayés qu'avec des tests automatiques. La clé publique de release est épinglée ; aucun dépôt de la famille n'a encore de release. Rien n'a été essayé sur du matériel réel.
+**Où en est le projet :** version 0.0.1. Le moteur de mise à jour, la ligne de commande et les fenêtres n'ont été essayés qu'avec des tests automatiques. La clé publique de release est épinglée : le canal des releases n'installe que celles signées avec elle, et aucune installation n'a été essayée. Rien n'a été essayé sur du matériel réel.
 
 ## Vue d'ensemble
 
 NEXUSWAVE est une plateforme modulaire de nœuds, de sous-systèmes et d'outils pour générer, traiter, distribuer, surveiller et contrôler la radiodiffusion FM analogique. Elle travaille en MPX bande de base ; elle ne génère ni n'amplifie de RF.
 
-Trouve, installe et met à jour les dépôts NEXUSWAVE un projet à la fois, en ligne de commande ou dans une fenêtre en huit langues. Chaque version candidate est compilée dans un dossier séparé avant d'être mise en place. La clé publique de release est épinglée, mais aucun dépôt n'a encore de release : le canal par défaut n'installe donc rien. Il contient aussi un modèle de la vérification d'un paquet de mise à jour signé pour un nœud et du retour arrière d'un paquet défectueux ; rien ne l'utilise encore et il ne lit ni appareil ni réseau.
+Trouve, installe et met à jour les dépôts NEXUSWAVE un projet à la fois, en ligne de commande ou dans une fenêtre en huit langues. Chaque version candidate est compilée dans un dossier séparé avant d'être mise en place. La clé publique de release est épinglée et le canal par défaut n'installe que les releases signées avec elle. Il contient aussi un modèle de la vérification d'un paquet de mise à jour signé pour un nœud et du retour arrière d'un paquet défectueux ; rien ne l'utilise encore et il ne lit ni appareil ni réseau.
 
 ## État du projet
 
