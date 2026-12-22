@@ -59,7 +59,7 @@ NO_RELEASE_KEY = "no release signing key is configured for NEXUSWAVE yet: nothin
 _KEY_TYPES = ("ssh-", "ecdsa-", "sk-")
 CHANNEL_RELEASE = "release"
 CHANNEL_DEVELOPMENT = "development"
-_RELEASE_TAG = re.compile(r"v(\d+)\.(\d+)\.(\d+)(?:\.(\d+))?")
+_RELEASE_TAG = re.compile(r"v(\d+)\.(\d+)\.(\d+)(?:\.(\d+))?", re.ASCII)
 
 
 def key_fingerprint(base64_blob: str) -> str:

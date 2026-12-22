@@ -16,6 +16,12 @@
 
 - A project manifest no longer accepts a version (or a `min_common`) written with digits of another script, such as full-width or Arabic-Indic digits: only the ASCII digits 0-9 make a version.
 
+- A version text with a sign, spaces, a final line break, underscores or digits of another script (`-1.2.3`, `1_0.2.3`) was read as a version; only plain numbers separated by dots are now.
+
+- The release tags and the version of a tool took digits of other scripts (full-width, Arabic-Indic) as numbers; they now read ASCII digits only.
+
+- An answer about the newest release of the phone app with a list of files that is not a list (or with entries that are not objects) ended the `android` command with an unhandled error; it is now refused with a message, and entries that are not objects are skipped. Tests of each case.
+
 ### Security
 
 - **The phone app is installed only when its signer is trusted:** `android --apply` now needs the certificate of the project (the file of trusted signers, or `--cert-sha256`); no certificate is included yet, so it has to be given, and `--allow-unpinned` is the explicit way to install without that check.

@@ -29,7 +29,7 @@ from .registry import ProjectEntry
 
 RULES_FILE = "toolchain_rules.json"
 RUN_TIMEOUT_S = 5
-VERSION = re.compile(r"(\d+)(?:\.(\d+))?")
+VERSION = re.compile(r"(\d+)(?:\.(\d+))?", re.ASCII)
 
 
 @dataclass(frozen=True)
