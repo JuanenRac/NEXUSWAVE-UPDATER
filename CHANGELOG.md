@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Fixed
+
+- **The `min_common` reader only accepts ASCII digits:** the shared `common_gate.py` matched versions with `\d`, which also takes Arabic-Indic and fullwidth digits, so a `min_common` written with them was read as a version. It now uses `[0-9]` and ends with `\Z`; the same change is in every copy of the file and the digest in the tests is updated. Test in `tests/test_common_gate.py`.
+
 ### Added
 
 - Tests of the signed release registry at its limits and in its failures, with a double of the verifying tool so they run the same everywhere (`tests/test_release_registry_limits.py`): every shape of a release that the format refuses, the same version on two boards, an unreadable or damaged registry, a verifier that fails, hangs or cannot run, a missing signers file, and what is accepted only for the exact project, version, commit, board and hash.
