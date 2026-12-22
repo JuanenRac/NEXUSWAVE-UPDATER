@@ -1,2 +1,3 @@
 # Public keys that sign the releases of the NEXUSWAVE ecosystem (OpenSSH allowed-signers format).
-# NOT CONFIGURED YET: there is no NEXUSWAVE release key, so this file holds none and signature.py pins none. The release channel installs nothing until both are set.
+# One key: the release key of the ecosystem. Its fingerprint is pinned in signature.py; changing this file alone makes every check fail closed.
+nexuswave-ecosystem@electrohobby3d.invalid namespaces="git" ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIJYMJFgTVouNR3OfCxEsDULBLVEH8QJfgJnaT4zmFc0Q nexuswave-release-signing

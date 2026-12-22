@@ -1,6 +1,6 @@
 # NEXUSWAVE-UPDATER: CLI Reference
 
-> **Not configured yet.** There is no NEXUSWAVE release key and no repository of the family has a release: the updater pins no key, trusts none and installs nothing from the release channel. What follows describes how the mechanism works once a key exists.
+> **No release yet.** The updater ships the public release key of the ecosystem and pins its fingerprint, but no repository of the family has a release, so nothing is installed from the release channel. What follows describes how the mechanism works.
 
 `nexuswave-updater` with no arguments opens a windowed Qt Quick GUI. Passing `--cli` switches
 to the headless argparse CLI documented here, before the optional desktop
