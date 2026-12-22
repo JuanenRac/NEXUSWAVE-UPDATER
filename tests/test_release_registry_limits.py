@@ -256,3 +256,26 @@ def test_the_command_to_sign_names_the_namespace_and_never_reads_the_key(tmp_pat
     command = rr.sign_command(tmp_path / "releases.json", tmp_path / "key")
     assert command == ["ssh-keygen", "-Y", "sign", "-f", str(tmp_path / "key"), "-n", rr.NAMESPACE, str(tmp_path / "releases.json")]
     assert not (tmp_path / "key").exists()
+
+
+@pytest.mark.parametrize("version", ["true", "false", "1.0", "[1]", "{}", "null"])
+def test_a_schema_version_that_is_not_the_integer_one_is_refused(version):
+    with pytest.raises(ValueError):
+        rr.parse_registry('{"schema_version": ' + version + ', "releases": []}')
+
+
+@pytest.mark.parametrize("value", ["NaN", "Infinity", "-Infinity"])
+def test_a_non_finite_number_in_a_release_is_refused(value):
+    with pytest.raises(ValueError):
+        rr.parse_registry('{"schema_version": 1, "releases": [{"project": "A", "version": ' + value + ', "commit": "' + COMMIT + '"}]}')
+
+
+@pytest.mark.parametrize("version", ["1.0.0\n", "1.0.0 ", " 1.0.0", "\u0661.0.0", "1.0.\u0662", "1..0"])
+def test_a_version_must_match_the_whole_text(version):
+    with pytest.raises(ValueError):
+        rr.parse_registry(_document([_item(version=version)]))
+
+
+def test_the_whole_registry_is_refused_when_one_release_is_bad():
+    with pytest.raises(ValueError):
+        rr.parse_registry(_document([_item(), _item(version="0.8.1.8", commit="short")]))
