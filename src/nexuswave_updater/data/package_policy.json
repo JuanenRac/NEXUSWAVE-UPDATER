@@ -1,0 +1,6 @@
+{
+  "max_boot_attempts": 3,
+  "max_package_bytes": 268435456,
+  "require_counter_increase": true,
+  "trusted_signers": []
+}

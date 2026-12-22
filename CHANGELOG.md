@@ -15,6 +15,7 @@
 - A step time limit of `NaN` or `Infinity` in a hand-edited settings file (`git_timeout_s`, `build_timeout_s`) no longer reaches the wait of the child process: a number that is not finite leaves the default, like any other value that is not a time. Tests of the limits at their edges (fractions, zero, an empty command).
 
 - A project manifest no longer accepts a version (or a `min_common`) written with digits of another script, such as full-width or Arabic-Indic digits: only the ASCII digits 0-9 make a version.
+- Model of the signed update package check and of rollback (`package_model.py`): a package is refused when it is malformed, too large, its digest does not match, its signer is not trusted, its signature fails, or its counter does not go up; an installed package runs as a trial in the inactive slot and is rolled back if it is not confirmed within the allowed number of boots. The bytes and the signature check are passed in, so nothing is read from a device or a network. The limits and the list of trusted signers (empty until a release key exists) are read from `data/package_policy.json`, which refuses unknown settings; with host tests.
 
 - A version text with a sign, spaces, a final line break, underscores or digits of another script (`-1.2.3`, `1_0.2.3`) was read as a version; only plain numbers separated by dots are now.
 
