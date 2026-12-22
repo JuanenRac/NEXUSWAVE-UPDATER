@@ -33,7 +33,7 @@ nexuswave-updater = "nexuswave_updater.main:main"
 where = ["src"]
 
 [tool.setuptools.package-data]
-nexuswave_updater = ["qml/*.qml", "assets/*", "data/allowed_signers", "data/apk_signers.json", "data/toolchain_rules.json", "data/update-profiles.json"]
+nexuswave_updater = ["qml/*.qml", "assets/*", "data/allowed_signers", "data/apk_signers.json", "data/package_policy.json", "data/toolchain_rules.json", "data/update-profiles.json"]
 
 [tool.ruff]
 line-length = 200
