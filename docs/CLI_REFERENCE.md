@@ -24,20 +24,31 @@ a package, where there is no such folder - the folder named by `--workspace`, by
 
 ```
 $ nexuswave-updater --cli -h
-usage: nexuswave-updater --cli [-h] [--version] {status,install,update,rollback,backups} ...
+usage: nexuswave-updater --cli [-h] [--version]
+                               {status,install,update,notify,tools,rollback,backups,android} ...
 
 Detects, installs, and manually updates the NEXUSWAVE ecosystem's
 projects on this machine.
 
 positional arguments:
-  {status,install,update,rollback,backups}
+  {status,install,update,notify,tools,rollback,backups,android}
     status              Show what's installed, its version, and the latest
                         GitHub version of every project.
     install             Clone and build ONE project that isn't installed yet.
     update              Pull and rebuild ONE project that's already installed.
+    notify              For a scheduled task: say which projects are outdated
+                        (and, with --ntfy-url, send it to a ntfy topic).
+                        Installs nothing; silent when all is up to date.
+    tools               Say which build tools ONE project needs (Node.js, JDK,
+                        ESP-IDF, OpenSCAD...) and which are missing on this
+                        machine.
     rollback            Put the newest backup of ONE project back in its place.
     backups             List the backups of replaced checkouts and the disk
                         they take; --prune N keeps the newest N of each.
+    android             Check the APK of the phone app against the hash its
+                        release publishes and, with --apply, install it over
+                        the previous version on a phone connected with adb.
+                        Without --apply it only says what it would do.
 
 options:
   -h, --help            show this help message and exit
@@ -175,6 +186,10 @@ diverged git history is built, the fast-forward is proven to fail, and
 `HEAD`/file content are proven byte-for-byte unchanged afterward. The separate
 `test_refuses_a_remote_manifest_version_lower_than_the_installed_version`
 proves that an otherwise fast-forwardable downgrade leaves `HEAD` unchanged.)
+
+### `android [--project NAME] [--apk APK] [--apply]`
+
+Checks the APK of the phone app (by default from the newest release of NEXUSWAVE-ANDROID) against the SHA-256 that the release publishes. Without `--apply` nothing is changed. With `--apply` it installs over the previous version on a phone connected with `adb`, and only if the signing certificate is trusted: the file of trusted signers or `--cert-sha256` (needs `apksigner`). **No certificate is shipped yet and NEXUSWAVE-ANDROID has no release**, so there is nothing to install from the release channel; an APK on disk needs `--apk` with `--sha256` or `--sha256-file`. `--allow-unpinned` installs without checking the signer and has to be asked for on purpose. `--serial` picks the phone when more than one is connected.
 
 ## Requirements
 

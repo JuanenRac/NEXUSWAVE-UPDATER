@@ -87,8 +87,8 @@ signature goes ahead under the default `warn` policy, with a warning in the acti
 
 ## Update profiles and signed tags
 
-The **Profile** selector (beside the offline check) preselects the projects of a machine role: the server computer, the minimal core, an operator PC or a development PC. The roles are listed in
-`NEXUSWAVE-DOCS/data/update-profiles.json` (a copy ships in `src/nexuswave_updater/data/update-profiles.json`, used when the workspace has no NEXUSWAVE-DOCS checkout). With a profile chosen, a mark at
+The **Profile** selector (beside the offline check) preselects the projects of a machine role: the server computer, the minimal core, an operator PC or a development PC. The roles ship with the updater in
+`src/nexuswave_updater/data/update-profiles.json`; a file `data/update-profiles.json` in a NEXUSWAVE-DOCS checkout of the workspace takes its place if there is one (there is none today). With a profile chosen, a mark at
 the start of each row shows whether the project is in it (click to include or exclude it), the batch buttons and their counts cover only the selected projects, and a line under the toolbar
 says what the profile is for and warns about the projects it lists that are not discovered on this machine (they are skipped, never an error). The profile and the adjustments are remembered in
 the settings file. The composition of the roles is a proposal, not confirmed, and that line says so.
