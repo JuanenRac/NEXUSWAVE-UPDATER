@@ -39,6 +39,20 @@ NEXUSWAVE is a modular platform of nodes, subsystems and tools to generate, proc
 
 Finds, installs and updates the NEXUSWAVE repositories one project at a time, from the command line or a window in eight languages. It builds each candidate in a staging folder before putting it in place. The public release key is pinned, and the default release channel installs only releases signed with it. It also holds a model of the check of a signed update package for a node and of the rollback of a bad one; nothing uses it yet and it reads no device or network.
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/updater-window.png" alt="The updater window with the family cloned side by side on a test machine." width="100%">
+</p>
+
+<p align="center"><em>The updater window with the family cloned side by side on a test machine.</em></p>
+
+<p align="center">
+  <img src="docs/screenshots/updater-about.png" alt="The About window of the updater." width="100%">
+</p>
+
+<p align="center"><em>The About window of the updater.</em></p>
+
 ## Project status
 
 🟢 Done and verified · 🟡 Works, with known limits · 🟠 Partly done or not verified yet · 🔴 Not done

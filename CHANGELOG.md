@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Screenshots in the eight READMEs, taken from the running software (`docs/screenshots/`); the captions say where the data comes from. The `Screenshots` workflow of NEXUSWAVE-DOCS takes them again.
+
 ## [0.0.2] - First release
 
 - The README (eight languages) and `docs/` no longer say that no release key is shipped or that no repository of the family has a release: the public key of the ecosystem is in `data/allowed_signers` and pinned, and the release channel installs only what is signed with it.

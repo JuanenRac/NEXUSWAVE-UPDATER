@@ -39,6 +39,20 @@ NEXUSWAVE è una piattaforma modulare di nodi, sottosistemi e strumenti per gene
 
 Trova, installa e aggiorna i repository NEXUSWAVE un progetto alla volta, da riga di comando o da una finestra in otto lingue. Compila ogni versione candidata in una cartella separata prima di metterla al suo posto. La chiave pubblica di release è fissata e il canale predefinito installa solo le release firmate con essa. Contiene inoltre un modello della verifica di un pacchetto di aggiornamento firmato per un nodo e del ripristino di uno difettoso; ancora nulla lo usa e non legge alcun dispositivo né rete.
 
+## Schermate
+
+<p align="center">
+  <img src="docs/screenshots/updater-window.png" alt="La finestra dell'aggiornatore con la famiglia clonata fianco a fianco su una macchina di prova." width="100%">
+</p>
+
+<p align="center"><em>La finestra dell'aggiornatore con la famiglia clonata fianco a fianco su una macchina di prova.</em></p>
+
+<p align="center">
+  <img src="docs/screenshots/updater-about.png" alt="La finestra Informazioni dell'aggiornatore." width="100%">
+</p>
+
+<p align="center"><em>La finestra Informazioni dell'aggiornatore.</em></p>
+
 ## Stato del progetto
 
 🟢 Fatto e verificato · 🟡 Funziona con limiti noti · 🟠 Parziale o non verificato · 🔴 Non fatto

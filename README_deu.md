@@ -39,6 +39,20 @@ NEXUSWAVE ist eine modulare Plattform aus Knoten, Teilsystemen und Werkzeugen, u
 
 Findet, installiert und aktualisiert die NEXUSWAVE-Repositorys Projekt für Projekt, per Kommandozeile oder Fenster in acht Sprachen. Jeder Kandidat wird in einem separaten Ordner gebaut, bevor er eingesetzt wird. Der öffentliche Release-Schlüssel ist festgelegt, und der voreingestellte Kanal installiert nur damit signierte Releases. Außerdem enthält er ein Modell der Prüfung eines signierten Aktualisierungspakets für einen Knoten und des Zurücksetzens eines fehlerhaften; noch nutzt es nichts, und es liest weder Gerät noch Netz.
 
+## Bildschirmfotos
+
+<p align="center">
+  <img src="docs/screenshots/updater-window.png" alt="Das Fenster des Updaters mit der nebeneinander geklonten Familie auf einem Testrechner." width="100%">
+</p>
+
+<p align="center"><em>Das Fenster des Updaters mit der nebeneinander geklonten Familie auf einem Testrechner.</em></p>
+
+<p align="center">
+  <img src="docs/screenshots/updater-about.png" alt="Das Info-Fenster des Updaters." width="100%">
+</p>
+
+<p align="center"><em>Das Info-Fenster des Updaters.</em></p>
+
 ## Projektstatus
 
 🟢 Fertig und geprüft · 🟡 Funktioniert mit bekannten Grenzen · 🟠 Teilweise oder ungeprüft · 🔴 Nicht vorhanden
