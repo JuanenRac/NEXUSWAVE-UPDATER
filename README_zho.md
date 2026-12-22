@@ -39,6 +39,20 @@ NEXUSWAVE 是用于生成、处理、分发、监测和控制模拟调频广播�
 
 可通过命令行或支持八种语言的窗口，逐个查找、安装和更新 NEXUSWAVE 仓库。每个候选版本先在单独的暂存文件夹中构建，然后才替换到位。发布公钥已固定，默认通道只安装用它签名的发布版本。 还包含节点签名更新包校验与故障包回滚的模型；目前尚无任何代码使用它，也不读取任何设备或网络。
 
+## 界面截图
+
+<p align="center">
+  <img src="docs/screenshots/updater-window.png" alt="在测试机上将整个系列并排克隆后的更新器窗口。" width="100%">
+</p>
+
+<p align="center"><em>在测试机上将整个系列并排克隆后的更新器窗口。</em></p>
+
+<p align="center">
+  <img src="docs/screenshots/updater-about.png" alt="更新器的“关于”窗口。" width="100%">
+</p>
+
+<p align="center"><em>更新器的“关于”窗口。</em></p>
+
 ## 项目状态
 
 🟢 已完成并验证 · 🟡 可用但有已知限制 · 🟠 部分完成或未验证 · 🔴 未完成

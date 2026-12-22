@@ -39,6 +39,20 @@ NEXUSWAVE est une plateforme modulaire de nœuds, de sous-systèmes et d'outils 
 
 Trouve, installe et met à jour les dépôts NEXUSWAVE un projet à la fois, en ligne de commande ou dans une fenêtre en huit langues. Chaque version candidate est compilée dans un dossier séparé avant d'être mise en place. La clé publique de release est épinglée et le canal par défaut n'installe que les releases signées avec elle. Il contient aussi un modèle de la vérification d'un paquet de mise à jour signé pour un nœud et du retour arrière d'un paquet défectueux ; rien ne l'utilise encore et il ne lit ni appareil ni réseau.
 
+## Captures d'écran
+
+<p align="center">
+  <img src="docs/screenshots/updater-window.png" alt="La fenêtre du programme de mise à jour avec la famille clonée côte à côte sur une machine d'essai." width="100%">
+</p>
+
+<p align="center"><em>La fenêtre du programme de mise à jour avec la famille clonée côte à côte sur une machine d'essai.</em></p>
+
+<p align="center">
+  <img src="docs/screenshots/updater-about.png" alt="La fenêtre À propos du programme de mise à jour." width="100%">
+</p>
+
+<p align="center"><em>La fenêtre À propos du programme de mise à jour.</em></p>
+
 ## État du projet
 
 🟢 Fait et vérifié · 🟡 Fonctionne avec des limites connues · 🟠 Partiel ou non vérifié · 🔴 Pas fait

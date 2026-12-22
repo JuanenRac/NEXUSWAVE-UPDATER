@@ -39,6 +39,20 @@ O NEXUSWAVE é uma plataforma modular de nós, subsistemas e ferramentas para ge
 
 Encontra, instala e atualiza os repositórios NEXUSWAVE um projeto de cada vez, na linha de comandos ou numa janela em oito idiomas. Compila cada versão candidata numa pasta separada antes de a colocar no lugar. A chave pública de releases está fixada e o canal predefinido só instala releases assinadas com ela. Tem ainda um modelo da verificação de um pacote de atualização assinado para um nó e da reversão de um pacote defeituoso; ainda nada o usa e não lê qualquer dispositivo nem rede.
 
+## Capturas de ecrã
+
+<p align="center">
+  <img src="docs/screenshots/updater-window.png" alt="A janela do atualizador com a família clonada lado a lado numa máquina de testes." width="100%">
+</p>
+
+<p align="center"><em>A janela do atualizador com a família clonada lado a lado numa máquina de testes.</em></p>
+
+<p align="center">
+  <img src="docs/screenshots/updater-about.png" alt="A janela Acerca de do atualizador." width="100%">
+</p>
+
+<p align="center"><em>A janela Acerca de do atualizador.</em></p>
+
 ## Estado do projeto
 
 🟢 Feito e verificado · 🟡 Funciona, com limites conhecidos · 🟠 Feito em parte ou por verificar · 🔴 Por fazer
