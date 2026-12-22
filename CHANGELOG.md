@@ -6,6 +6,8 @@
 
 - Tests of the signed release registry at its limits and in its failures, with a double of the verifying tool so they run the same everywhere (`tests/test_release_registry_limits.py`): every shape of a release that the format refuses, the same version on two boards, an unreadable or damaged registry, a verifier that fails, hangs or cannot run, a missing signers file, and what is accepted only for the exact project, version, commit, board and hash.
 
+- Tests of the project manifest and of version text at their edges (`tests/test_manifest_edges.py`): texts that are not an object, a byte-order mark, a final new line, versions with spaces, signs, a new line or a wrong number of parts, values that are not texts, empty or repeated lists, the exact words of maturity, ecosystem and schema, names in `requires`, and how a version is read from text when the pattern does not match.
+
 ### Fixed
 
 - The signed release registry no longer accepts `schema_version: true` as version 1: the schema version must be the integer 1. More limit tests of the registry: non-integer schema versions, numbers that are not finite, versions that must match as a whole and in ASCII digits only and one bad release refusing the whole file.
