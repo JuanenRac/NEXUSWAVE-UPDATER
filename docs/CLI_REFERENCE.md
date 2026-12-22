@@ -57,7 +57,7 @@ options:
 
 ```
 $ nexuswave-updater --cli --version
-nexuswave-updater 0.0.1
+nexuswave-updater 0.0.2
 ```
 
 `install`/`update` are deliberately separate from `status` and always
