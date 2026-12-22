@@ -12,6 +12,8 @@
 
 - A step time limit of `NaN` or `Infinity` in a hand-edited settings file (`git_timeout_s`, `build_timeout_s`) no longer reaches the wait of the child process: a number that is not finite leaves the default, like any other value that is not a time. Tests of the limits at their edges (fractions, zero, an empty command).
 
+- A project manifest no longer accepts a version (or a `min_common`) written with digits of another script, such as full-width or Arabic-Indic digits: only the ASCII digits 0-9 make a version.
+
 ### Security
 
 - **The phone app is installed only when its signer is trusted:** `android --apply` now needs the certificate of the project (the file of trusted signers, or `--cert-sha256`); no certificate is included yet, so it has to be given, and `--allow-unpinned` is the explicit way to install without that check.

@@ -30,7 +30,7 @@ from typing import Any
 MANIFEST_FILE = "nexuswave.project.json"
 SCHEMA_VERSION = "1.0"
 ECOSYSTEM_ID = "NEXUSWAVE"
-VERSION_RE = re.compile(r"^\d+\.\d+\.\d+(?:\.\d+)?$")
+VERSION_RE = re.compile(r"^\d+\.\d+\.\d+(?:\.\d+)?$", re.ASCII)   # ASCII: full-width or Arabic-Indic digits are not a version
 VALID_MATURITY = frozenset({"scaffolding", "functional", "established", "production"})
 
 
