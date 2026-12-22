@@ -6,6 +6,10 @@
 
 - Tests of the signed release registry at its limits and in its failures, with a double of the verifying tool so they run the same everywhere (`tests/test_release_registry_limits.py`): every shape of a release that the format refuses, the same version on two boards, an unreadable or damaged registry, a verifier that fails, hangs or cannot run, a missing signers file, and what is accepted only for the exact project, version, commit, board and hash.
 
+### Fixed
+
+- The signed release registry no longer accepts `schema_version: true` as version 1: the schema version must be the integer 1. More limit tests of the registry: non-integer schema versions, numbers that are not finite, versions that must match as a whole and in ASCII digits only and one bad release refusing the whole file.
+
 ### Security
 
 - **The phone app is installed only when its signer is trusted:** `android --apply` now needs the certificate of the project (the file of trusted signers, or `--cert-sha256`); no certificate is included yet, so it has to be given, and `--allow-unpinned` is the explicit way to install without that check.

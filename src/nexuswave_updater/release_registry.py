@@ -37,7 +37,7 @@ IDENTITY = "nexuswave-ecosystem@electrohobby3d.invalid"
 SCHEMA_VERSION = 1
 _COMMIT = re.compile(r"[0-9a-f]{40}")
 _SHA256 = re.compile(r"[0-9a-f]{64}")
-_VERSION = re.compile(r"\d+\.\d+\.\d+(\.\d+)?")
+_VERSION = re.compile(r"\d+\.\d+\.\d+(\.\d+)?", re.ASCII)
 
 Runner = Callable[..., "subprocess.CompletedProcess[str]"]
 
@@ -57,7 +57,7 @@ def parse_registry(text: str) -> list[Release]:
         document = json.loads(text)
     except ValueError as exc:
         raise ValueError(f"the registry is not JSON ({exc})") from exc
-    if not isinstance(document, dict) or document.get("schema_version") != SCHEMA_VERSION or not isinstance(document.get("releases"), list):
+    if not isinstance(document, dict) or type(document.get("schema_version")) is not int or document["schema_version"] != SCHEMA_VERSION or not isinstance(document.get("releases"), list):
         raise ValueError("the registry is not schema_version 1 with a list of releases")
     found: list[Release] = []
     seen: set[tuple[str, str, str | None]] = set()
