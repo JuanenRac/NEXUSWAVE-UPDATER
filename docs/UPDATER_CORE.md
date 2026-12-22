@@ -13,6 +13,10 @@ code in every updater.
   To change the file, change every copy and the digest in every test.
 - `updater_core.py` is not shared: it holds the profile of this family and `profile_for`, which refuses an unknown family instead of falling back to another one.
 
+## Signed packages for a node (model only)
+
+`package_model.py` models how a signed update package of a node would be checked (form, size, digest, trusted signer, signature, a counter that must go up) and how one that does not confirm in the allowed number of boots is rolled back to the other slot. No command of the updater uses it, it reads no device or network, and the list of trusted signers in `src/nexuswave_updater/data/package_policy.json` is empty, so every package is refused.
+
 ## The profile of this updater
 
 | Field | Value |

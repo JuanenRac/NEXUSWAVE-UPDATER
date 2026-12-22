@@ -45,6 +45,10 @@
 <text x="860" y="232" text-anchor="start" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="13" font-weight="400" fill="#94A3B8">Python package</text>
 <rect x="620" y="254" width="540" height="38" rx="8" fill="#05132E"/>
 <rect x="620" y="254" width="4" height="38" rx="2" fill="#94A3B8"/>
-<text x="638" y="278" text-anchor="start" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="15" font-weight="600" fill="#F8FAFC">run-gui.vbs</text>
-<text x="860" y="278" text-anchor="start" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="13" font-weight="400" fill="#94A3B8">Windows launcher of the window</text>
+<text x="638" y="278" text-anchor="start" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="15" font-weight="600" fill="#F8FAFC">README.md</text>
+<text x="860" y="278" text-anchor="start" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="13" font-weight="400" fill="#94A3B8">This document, in eight languages</text>
+<rect x="620" y="300" width="540" height="38" rx="8" fill="#05132E"/>
+<rect x="620" y="300" width="4" height="38" rx="2" fill="#94A3B8"/>
+<text x="638" y="324" text-anchor="start" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="15" font-weight="600" fill="#F8FAFC">run-gui.vbs</text>
+<text x="860" y="324" text-anchor="start" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="13" font-weight="400" fill="#94A3B8">Windows launcher of the window</text>
 </svg>
