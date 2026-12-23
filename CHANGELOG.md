@@ -14,6 +14,10 @@
 
 - Screenshots in the eight READMEs, taken from the running software (`docs/screenshots/`); the captions say where the data comes from. The `Screenshots` workflow of NEXUSWAVE-DOCS takes them again.
 
+### Added
+
+- The certificate of the release key is now included for the phone and watch apps (`NEXUSWAVE-ANDROID` and `NEXUSWAVE-WATCH-ANDROID`), so `android --apply` installs their published APK only when it is signed with it, without `--cert-sha256` or `--allow-unpinned` (`apksigner` of the Android build-tools is needed).
+
 ## [0.0.2] - First release
 
 - The README (eight languages) and `docs/` no longer say that no release key is shipped or that no repository of the family has a release: the public key of the ecosystem is in `data/allowed_signers` and pinned, and the release channel installs only what is signed with it.
