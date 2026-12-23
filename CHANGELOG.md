@@ -4,6 +4,7 @@
 
 ### Changed
 
+- README screenshots of the window taken again with the current versions.
 - On Linux the window and the terminal menu show every project at first, as on the other systems, not only the server ones.
 
 ### Fixed
