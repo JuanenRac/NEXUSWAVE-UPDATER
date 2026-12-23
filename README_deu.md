@@ -33,6 +33,10 @@ GPL-3.0-or-later - see LICENSE
 
 **Stand:** Version 0.0.2. Update-Engine, Kommandozeile und Fenster sind nur mit automatischen Tests erprobt. Der öffentliche Release-Schlüssel ist festgelegt: Der Release-Kanal installiert nur damit signierte Releases, und noch keine Installation daraus wurde erprobt. Nichts wurde auf echter Hardware erprobt.
 
+| | |
+|---|---|
+| Tests | 1217 (`pytest`) |
+
 ## Überblick
 
 NEXUSWAVE ist eine modulare Plattform aus Knoten, Teilsystemen und Werkzeugen, um analogen UKW-Rundfunk zu erzeugen, zu verarbeiten, zu verteilen, zu überwachen und zu steuern. Sie arbeitet mit MPX im Basisband; sie erzeugt und verstärkt kein HF-Signal.
@@ -129,6 +133,7 @@ python -m nexuswave_updater --cli status
 * **[NEXUSWAVE-TOOLS](https://github.com/JuanenRac/NEXUSWAVE-TOOLS)** - Werkzeuge für Test, Diagnose und Wartung
 * **NEXUSWAVE-UPDATER** (dieses Repository) - Installiert und aktualisiert NEXUSWAVE auf einem Rechner
 * **[NEXUSWAVE-ANDROID](https://github.com/JuanenRac/NEXUSWAVE-ANDROID)** - Fernbedienung und Überwachung auf Android
+* **[NEXUSWAVE-IOS](https://github.com/JuanenRac/NEXUSWAVE-IOS)** - Fernbedienung und Überwachung auf dem iPhone
 * **[NEXUSWAVE-WATCH-ANDROID](https://github.com/JuanenRac/NEXUSWAVE-WATCH-ANDROID)** - Zustand und Alarme auf einer Wear-OS-Uhr
 
 ## 👤 Autor
