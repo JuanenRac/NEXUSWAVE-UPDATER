@@ -189,7 +189,7 @@ proves that an otherwise fast-forwardable downgrade leaves `HEAD` unchanged.)
 
 ### `android [--project NAME] [--apk APK] [--apply]`
 
-Checks the APK of the phone app (by default from the newest release of NEXUSWAVE-ANDROID) against the SHA-256 that the release publishes. Without `--apply` nothing is changed. With `--apply` it installs over the previous version on a phone connected with `adb`, and only if the signing certificate is trusted: the file of trusted signers or `--cert-sha256` (needs `apksigner`). **No certificate is shipped yet and NEXUSWAVE-ANDROID has no release**, so there is nothing to install from the release channel; an APK on disk needs `--apk` with `--sha256` or `--sha256-file`. `--allow-unpinned` installs without checking the signer and has to be asked for on purpose. `--serial` picks the phone when more than one is connected.
+Checks the APK of the phone app (by default from the newest release of NEXUSWAVE-ANDROID) against the SHA-256 that the release publishes. Without `--apply` nothing is changed. With `--apply` it installs over the previous version on a phone connected with `adb`, and only if the signing certificate is trusted: the file of trusted signers or `--cert-sha256` (needs `apksigner`). The certificate of the release key is shipped for NEXUSWAVE-ANDROID and NEXUSWAVE-WATCH-ANDROID. **Neither has a published release yet**, so there is nothing to install from the release channel; an APK on disk needs `--apk` with `--sha256` or `--sha256-file`. `--allow-unpinned` installs without checking the signer and has to be asked for on purpose. `--serial` picks the phone when more than one is connected.
 
 ## Requirements
 
