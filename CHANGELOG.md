@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [0.0.3] - Clearer window and terminal views
+
 - CodeQL workflow: newer pinned version of the CodeQL action.
 - README (eight languages): the quick facts give the number of automated tests. The list of repositories includes NEXUSWAVE-IOS.
 

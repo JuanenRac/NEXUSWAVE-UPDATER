@@ -25,13 +25,13 @@ GPL-3.0-or-later - see LICENSE
 
 <p align="center">
   <img src="https://img.shields.io/badge/License-GPL--3.0--or--later-0284c7.svg" alt="License">
-  <img src="https://img.shields.io/badge/Version-0.0.2-1d4ed8.svg" alt="Version">
+  <img src="https://img.shields.io/badge/Version-0.0.3-1d4ed8.svg" alt="Version">
   <img src="https://img.shields.io/badge/Maturity-scaffolding-94a3b8.svg" alt="Maturity">
 </p>
 
 ---
 
-**現状:** バージョン0.0.2。更新エンジン、コマンドライン、ウィンドウは自動テストでのみ試しています。リリース用の公開鍵は固定済みで、リリースチャネルはその鍵で署名されたリリースのみをインストールします。実際のインストールはまだ試していません。実機では何も試していません。
+**現状:** バージョン0.0.3。更新エンジン、コマンドライン、ウィンドウは自動テストでのみ試しています。リリース用の公開鍵は固定済みで、リリースチャネルはその鍵で署名されたリリースのみをインストールします。実際のインストールはまだ試していません。実機では何も試していません。
 
 | | |
 |---|---|
