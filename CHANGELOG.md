@@ -6,6 +6,7 @@
 
 ### Changed
 
+- The project manifest, the package description and the texts (eight languages) describe what the updater does today in place of calling it a skeleton.
 - README screenshots of the window taken again with the current versions.
 - On Linux the window and the terminal menu show every project at first, as on the other systems, not only the server ones.
 
