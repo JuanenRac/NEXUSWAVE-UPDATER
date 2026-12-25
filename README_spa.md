@@ -25,13 +25,13 @@ GPL-3.0-or-later - see LICENSE
 
 <p align="center">
   <img src="https://img.shields.io/badge/License-GPL--3.0--or--later-0284c7.svg" alt="License">
-  <img src="https://img.shields.io/badge/Version-0.0.3-1d4ed8.svg" alt="Version">
+  <img src="https://img.shields.io/badge/Version-0.0.4-1d4ed8.svg" alt="Version">
   <img src="https://img.shields.io/badge/Maturity-scaffolding-94a3b8.svg" alt="Maturity">
 </p>
 
 ---
 
-**Dónde está:** versión 0.0.3. El motor de actualización, la línea de comandos y las ventanas solo se han probado con pruebas automáticas. La clave pública de releases está fijada: el canal de releases solo instala las firmadas con ella, y no se ha probado a instalar ninguna. Nada se ha probado en hardware real.
+**Dónde está:** versión 0.0.4. El motor de actualización, la línea de comandos y las ventanas solo se han probado con pruebas automáticas. La clave pública de releases está fijada: el canal de releases solo instala las firmadas con ella, y no se ha probado a instalar ninguna. Nada se ha probado en hardware real.
 
 | | |
 |---|---|
