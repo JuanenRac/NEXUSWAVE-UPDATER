@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- A damaged lock file of a workspace, or a step limit in the settings too large to count with, no longer ends the updater with a traceback.
+- More tests: damaged lock files and step limits.
 - CI: a push starts the workflows only on `main`, so a pull request is no longer checked twice.
 
 ## [0.0.3] - Clearer window and terminal views

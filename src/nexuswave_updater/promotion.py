@@ -43,7 +43,7 @@ def state_directory(workspace_root: Path) -> Path:
 # ---- the lock -------------------------------------------------------------------------------------------------------------------------------------
 
 def _process_is_alive(pid: int) -> bool:
-    if pid <= 0:
+    if not 0 < pid < 2**31:   # no process has a larger number: a damaged lock file can hold one
         return False
     if os.name == "nt":
         try:
@@ -78,7 +78,7 @@ class WorkspaceLock:
         try:
             data = json.loads(self.path.read_text(encoding="utf-8"))
             return int(data["pid"]), float(data["at"])
-        except (OSError, ValueError, KeyError, TypeError):
+        except (OSError, ValueError, KeyError, TypeError, OverflowError, RecursionError):   # anything a damaged file can hold
             return None
 
     def acquire(self) -> None:
