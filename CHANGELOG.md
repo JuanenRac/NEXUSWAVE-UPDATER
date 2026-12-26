@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- The screen repository is now NEXUSWAVE-HMI.
+
 ## [0.0.5] - The network screen joins the node profile
 
 - Project manifest: maturity `functional` and evidence `simulator`, shown by the README files and the banner. Tried with automated tests and simulation, not on real hardware.
