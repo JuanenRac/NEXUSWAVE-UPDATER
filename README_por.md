@@ -25,13 +25,13 @@ GPL-3.0-or-later - see LICENSE
 
 <p align="center">
   <img src="https://img.shields.io/badge/License-GPL--3.0--or--later-0284c7.svg" alt="License">
-  <img src="https://img.shields.io/badge/Version-0.0.4-1d4ed8.svg" alt="Version">
+  <img src="https://img.shields.io/badge/Version-0.0.5-1d4ed8.svg" alt="Version">
   <img src="https://img.shields.io/badge/Maturity-functional-94a3b8.svg" alt="Maturity">
 </p>
 
 ---
 
-**Ponto da situação:** versão 0.0.4. O motor de atualização, a linha de comandos e as janelas só foram experimentados com testes automáticos. A chave pública de releases está fixada: o canal de releases só instala as assinadas com ela, e nenhuma instalação foi experimentada. Nada foi experimentado em hardware real.
+**Ponto da situação:** versão 0.0.5. O motor de atualização, a linha de comandos e as janelas só foram experimentados com testes automáticos. A chave pública de releases está fixada: o canal de releases só instala as assinadas com ela, e nenhuma instalação foi experimentada. Nada foi experimentado em hardware real.
 
 | | |
 |---|---|
@@ -129,6 +129,7 @@ python -m nexuswave_updater --cli status
 * **[NEXUSWAVE-UI](https://github.com/JuanenRac/NEXUSWAVE-UI)** - Componentes web partilhados e regras de design
 * **[NEXUSWAVE-STUDIO](https://github.com/JuanenRac/NEXUSWAVE-STUDIO)** - Consola web do NEXUSWAVE
 * **[NEXUSWAVE-HMI-LOCAL](https://github.com/JuanenRac/NEXUSWAVE-HMI-LOCAL)** - Ecrã tátil local de operação
+* **[NEXUSWAVE-HMI-NETWORK](https://github.com/JuanenRac/NEXUSWAVE-HMI-NETWORK)** - Um painel autónomo para a bancada ou a parede: um ecrã tátil ESP32-P4 de 10,1 polegadas que funciona sozinho e chega ao servidor por Ethernet ou Wi-Fi
 * **[NEXUSWAVE-HARDWARE](https://github.com/JuanenRac/NEXUSWAVE-HARDWARE)** - Eletrónica, mecânica e cadeia MPX analógica
 * **[NEXUSWAVE-TOOLS](https://github.com/JuanenRac/NEXUSWAVE-TOOLS)** - Utilitários de teste, diagnóstico e manutenção
 * **NEXUSWAVE-UPDATER** (este repositório) - Instala e atualiza o NEXUSWAVE num computador

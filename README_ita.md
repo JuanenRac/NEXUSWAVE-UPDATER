@@ -25,13 +25,13 @@ GPL-3.0-or-later - see LICENSE
 
 <p align="center">
   <img src="https://img.shields.io/badge/License-GPL--3.0--or--later-0284c7.svg" alt="License">
-  <img src="https://img.shields.io/badge/Version-0.0.4-1d4ed8.svg" alt="Version">
+  <img src="https://img.shields.io/badge/Version-0.0.5-1d4ed8.svg" alt="Version">
   <img src="https://img.shields.io/badge/Maturity-functional-94a3b8.svg" alt="Maturity">
 </p>
 
 ---
 
-**A che punto è:** versione 0.0.4. Il motore di aggiornamento, la riga di comando e le finestre sono provati solo con test automatici. La chiave pubblica di release è fissata: il canale delle release installa solo quelle firmate con essa, e nessuna installazione è stata provata. Nulla è stato provato su hardware reale.
+**A che punto è:** versione 0.0.5. Il motore di aggiornamento, la riga di comando e le finestre sono provati solo con test automatici. La chiave pubblica di release è fissata: il canale delle release installa solo quelle firmate con essa, e nessuna installazione è stata provata. Nulla è stato provato su hardware reale.
 
 | | |
 |---|---|
@@ -129,6 +129,7 @@ python -m nexuswave_updater --cli status
 * **[NEXUSWAVE-UI](https://github.com/JuanenRac/NEXUSWAVE-UI)** - Componenti web condivisi e regole di design
 * **[NEXUSWAVE-STUDIO](https://github.com/JuanenRac/NEXUSWAVE-STUDIO)** - Console web di NEXUSWAVE
 * **[NEXUSWAVE-HMI-LOCAL](https://github.com/JuanenRac/NEXUSWAVE-HMI-LOCAL)** - Schermo tattile locale di esercizio
+* **[NEXUSWAVE-HMI-NETWORK](https://github.com/JuanenRac/NEXUSWAVE-HMI-NETWORK)** - Un pannello autonomo per il banco o la parete: uno schermo touch ESP32-P4 da 10,1 pollici che funziona da solo e raggiunge il server via Ethernet o Wi-Fi
 * **[NEXUSWAVE-HARDWARE](https://github.com/JuanenRac/NEXUSWAVE-HARDWARE)** - Elettronica, meccanica e catena MPX analogica
 * **[NEXUSWAVE-TOOLS](https://github.com/JuanenRac/NEXUSWAVE-TOOLS)** - Utilità di prova, diagnostica e manutenzione
 * **NEXUSWAVE-UPDATER** (questo repository) - Installa e aggiorna NEXUSWAVE su un computer
