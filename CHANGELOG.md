@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- Nodes profile: added NEXUSWAVE-HMI-NETWORK, the networked 10.1 inch panel.
 - Shared project tool: `ctest` runs with `--no-tests=error`, so a test build that registers no test fails instead of passing.
 - The changelog is no longer merged with `merge=union`, which left entries repeated or in the wrong section.
 
