@@ -25,13 +25,13 @@ GPL-3.0-or-later - see LICENSE
 
 <p align="center">
   <img src="https://img.shields.io/badge/License-GPL--3.0--or--later-0284c7.svg" alt="License">
-  <img src="https://img.shields.io/badge/Version-0.0.4-1d4ed8.svg" alt="Version">
+  <img src="https://img.shields.io/badge/Version-0.0.5-1d4ed8.svg" alt="Version">
   <img src="https://img.shields.io/badge/Maturity-functional-94a3b8.svg" alt="Maturity">
 </p>
 
 ---
 
-**Dónde está:** versión 0.0.4. El motor de actualización, la línea de comandos y las ventanas solo se han probado con pruebas automáticas. La clave pública de releases está fijada: el canal de releases solo instala las firmadas con ella, y no se ha probado a instalar ninguna. Nada se ha probado en hardware real.
+**Dónde está:** versión 0.0.5. El motor de actualización, la línea de comandos y las ventanas solo se han probado con pruebas automáticas. La clave pública de releases está fijada: el canal de releases solo instala las firmadas con ella, y no se ha probado a instalar ninguna. Nada se ha probado en hardware real.
 
 | | |
 |---|---|
@@ -129,6 +129,7 @@ python -m nexuswave_updater --cli status
 * **[NEXUSWAVE-UI](https://github.com/JuanenRac/NEXUSWAVE-UI)** - Componentes web compartidos y reglas de diseño
 * **[NEXUSWAVE-STUDIO](https://github.com/JuanenRac/NEXUSWAVE-STUDIO)** - Consola web de NEXUSWAVE
 * **[NEXUSWAVE-HMI-LOCAL](https://github.com/JuanenRac/NEXUSWAVE-HMI-LOCAL)** - Pantalla táctil local de operación
+* **[NEXUSWAVE-HMI-NETWORK](https://github.com/JuanenRac/NEXUSWAVE-HMI-NETWORK)** - Un panel independiente para el banco o la pared: una pantalla táctil ESP32-P4 de 10,1 pulgadas que funciona sola y llega al servidor por Ethernet o Wi-Fi
 * **[NEXUSWAVE-HARDWARE](https://github.com/JuanenRac/NEXUSWAVE-HARDWARE)** - Electrónica, mecánica y cadena MPX analógica
 * **[NEXUSWAVE-TOOLS](https://github.com/JuanenRac/NEXUSWAVE-TOOLS)** - Utilidades de prueba, diagnóstico y mantenimiento
 * **NEXUSWAVE-UPDATER** (este repositorio) - Instala y actualiza NEXUSWAVE en un ordenador

@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [0.0.5] - The network screen joins the node profile
+
 - Project manifest: maturity `functional` and evidence `simulator`, shown by the README files and the banner. Tried with automated tests and simulation, not on real hardware.
 - Nodes profile: added NEXUSWAVE-HMI-NETWORK, the networked 10.1 inch panel.
 - Shared project tool: `ctest` runs with `--no-tests=error`, so a test build that registers no test fails instead of passing.
