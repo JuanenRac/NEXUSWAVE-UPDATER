@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+- Shared project tool: `ctest` runs with `--no-tests=error`, so a test build that registers no test fails instead of passing.
+- The changelog is no longer merged with `merge=union`, which left entries repeated or in the wrong section.
+
 ## [0.0.4] - A damaged lock file no longer stops the updater
 
 - A damaged lock file of a workspace, or a step limit in the settings too large to count with, no longer ends the updater with a traceback.
